@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universities - CSC Consult AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="dashboard-nav">
+
+    <div class="logo">
+        CSC Consult AI
+    </div>
+
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="profile.html">Profile</a>
+        <a href="recommendations.html">Recommendations</a>
+        <a href="universities.html" class="active">Universities</a>
+        <a href="documents.html">Documents</a>
+        <a href="chatbot.html">Chatbot</a>
+        <a href="deadlines.html">Deadlines</a>
+    </nav>
+
+    <div class="auth-buttons">
+        <a href="#" id="logoutBtn" class="btn-outline">
+            Logout
+        </a>
+    </div>
+
+</header>
+
+
+<main class="dashboard-main">
+
+    <h1>University Search & Compare</h1>
+
+    <p class="page-subtitle">
+        Search universities, explore programs, and compare your preferred options.
+    </p>
+
+
+    <!-- SEARCH & FILTERS -->
+
+    <section class="university-filters">
+
+        <div class="filter-group search-group">
+            <label for="searchInput">Search University</label>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search by university name..."
+            >
+        </div>
+
+
+        <div class="filter-group">
+
+            <label for="degreeFilter">
+                Degree Level
+            </label>
+
+            <select id="degreeFilter">
+                <option value="">All Levels</option>
+                <option value="Bachelor">Bachelor</option>
+                <option value="Master">Master</option>
+                <option value="PhD">PhD</option>
+                <option value="Graduate">Graduate</option>
+            </select>
+
+        </div>
+
+
+        <div class="filter-group">
+
+            <label for="cityFilter">
+                City
+            </label>
+
+            <select id="cityFilter">
+
+                <option value="">
+                    All Cities
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <div class="filter-group">
+
+            <label for="fieldFilter">
+                Field / Program
+            </label>
+
+            <input
+                type="text"
+                id="fieldFilter"
+                placeholder="e.g. Computer Science"
+            >
+
+        </div>
+
+
+        <div class="filter-group">
+
+            <label for="scholarshipFilter">
+                CSC Scholarship
+            </label>
+
+            <select id="scholarshipFilter">
+
+                <option value="">
+                    All Universities
+                </option>
+
+                <option value="true">
+                    CSC Available
+                </option>
+
+                <option value="false">
+                    Not Available
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <div class="filter-actions">
+
+            <button
+                type="button"
+                id="searchBtn"
+                class="btn-primary"
+            >
+                Search
+            </button>
+
+            <button
+                type="button"
+                id="clearBtn"
+                class="btn-outline"
+            >
+                Clear
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- RESULT INFORMATION -->
+
+    <section class="university-result-header">
+
+        <div>
+
+            <h2>
+                Available Universities
+            </h2>
+
+            <p id="resultCount">
+                Loading universities...
+            </p>
+
+        </div>
+
+        <button
+            type="button"
+            id="compareBtn"
+            class="btn-primary"
+            disabled
+        >
+            Compare Selected
+        </button>
+
+    </section>
+
+
+    <!-- LOADING -->
+
+    <div
+        id="loadingMessage"
+        class="university-message"
+    >
+        Loading universities...
+    </div>
+
+
+    <!-- ERROR -->
+
+    <div
+        id="errorMessage"
+        class="university-message error-message"
+        style="display: none;"
+    >
+    </div>
+
+
+    <!-- UNIVERSITY RESULTS -->
+
+    <section
+        id="universityList"
+        class="university-grid"
+    >
+    </section>
+
+
+    <!-- EMPTY -->
+
+    <div
+        id="emptyMessage"
+        class="university-message"
+        style="display: none;"
+    >
+
+        <h3>
+            No universities found
+        </h3>
+
+        <p>
+            Try changing your search or filters.
+        </p>
+
+    </div>
+
+
+    <!-- COMPARE SECTION -->
+
+    <section
+        id="compareSection"
+        class="compare-section"
+        style="display: none;"
+    >
+
+        <div class="compare-header">
+
+            <div>
+
+                <h2>
+                    University Comparison
+                </h2>
+
+                <p>
+                    Compare your selected universities side-by-side.
+                </p>
+
+            </div>
+
+            <button
+                type="button"
+                id="closeCompareBtn"
+                class="btn-outline"
+            >
+                Close
+            </button>
+
+        </div>
+
+
+        <div
+            id="compareContent"
+            class="compare-table-wrapper"
+        >
+        </div>
+
+    </section>
+
+</main>
+
+
+<script src="js/auth-check.js"></script>
+<script src="js/logout.js"></script>
+<script src="js/universities.js"></script>
+
+</body>
+</html>

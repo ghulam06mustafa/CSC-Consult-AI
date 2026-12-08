@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scholarships - CSC Consult AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="dashboard-nav">
+
+    <div class="logo">
+        CSC Consult AI
+    </div>
+
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="profile.html">Profile</a>
+        <a href="recommendations.html">Recommendations</a>
+        <a href="universities.html">Universities</a>
+        <a href="scholarships.html" class="active">Scholarships</a>
+        <a href="documents.html">Documents</a>
+        <a href="chatbot.html">Chatbot</a>
+        <a href="deadlines.html">Deadlines</a>
+    </nav>
+
+    <div class="auth-buttons">
+        <a href="#" id="logoutBtn" class="btn-outline">
+            Logout
+        </a>
+    </div>
+
+</header>
+
+
+<main class="dashboard-main">
+
+    <h1>Scholarship Matching</h1>
+
+    <p class="page-subtitle">
+        Find scholarships that match your academic profile and eligibility.
+    </p>
+
+
+    <!-- VIEW BUTTONS -->
+
+    <div class="scholarship-tabs">
+
+        <button
+            type="button"
+            id="allScholarshipsBtn"
+            class="scholarship-tab active"
+        >
+            All Scholarships
+        </button>
+
+        <button
+            type="button"
+            id="myMatchesBtn"
+            class="scholarship-tab"
+        >
+            My Matches
+        </button>
+
+    </div>
+
+
+    <!-- STATUS -->
+
+    <div
+        id="loadingMessage"
+        class="scholarship-message"
+    >
+        Loading scholarships...
+    </div>
+
+
+    <div
+        id="errorMessage"
+        class="scholarship-message scholarship-error"
+        style="display: none;"
+    >
+    </div>
+
+
+    <div
+        id="emptyMessage"
+        class="scholarship-message"
+        style="display: none;"
+    >
+        <h3>No scholarships found</h3>
+
+        <p>
+            No scholarship records are currently available.
+        </p>
+    </div>
+
+
+    <!-- SCHOLARSHIP LIST -->
+
+    <section
+        id="scholarshipList"
+        class="scholarship-grid"
+    >
+    </section>
+
+</main>
+
+
+<script src="js/auth-check.js"></script>
+<script src="js/logout.js"></script>
+<script src="js/scholarships.js"></script>
+
+</body>
+</html>

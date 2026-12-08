@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Documents - CSC Consult AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- TOP NAV -->
+    <header class="dashboard-nav">
+
+        <div class="logo">
+            CSC Consult AI
+        </div>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="profile.html">Profile</a>
+            <a href="recommendations.html">Recommendations</a>
+            <a href="universities.html">Universities</a>
+            <a href="scholarships.html">Scholarships</a>
+            <a href="documents.html" class="active">Documents</a>
+            <a href="chatbot.html">Chatbot</a>
+            <a href="deadlines.html">Deadlines</a>
+        </nav>
+
+        <div class="auth-buttons">
+            <a href="#" id="logoutBtn" class="btn-outline">
+                Logout
+            </a>
+        </div>
+
+    </header>
+
+
+    <!-- MAIN -->
+    <main class="dashboard-main">
+
+        <h1>AI Document Generator</h1>
+
+        <p class="page-subtitle">
+            Generate scholarship and university application documents
+            using your student profile and additional information.
+        </p>
+
+
+        <!-- DOCUMENT FORM -->
+        <div class="form-container">
+
+            <div class="form-group">
+
+                <label for="docType">
+                    Select Document Type
+                </label>
+
+                <select id="docType">
+
+                    <option value="sop">
+                        Statement of Purpose (SOP)
+                    </option>
+
+                    <option value="cv">
+                        Curriculum Vitae (CV)
+                    </option>
+
+                    <option value="lor">
+                        Letter of Recommendation (LOR)
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="docInput">
+                    Enter Details
+                </label>
+
+                <textarea
+                    id="docInput"
+                    rows="8"
+                    placeholder="Write your academic background, achievements, research interests, projects, career goals, experience, or other relevant information..."
+                ></textarea>
+
+            </div>
+
+
+            <button
+                id="generateDocBtn"
+                class="btn-primary"
+            >
+                Generate Document
+            </button>
+
+        </div>
+
+
+        <!-- OUTPUT -->
+        <div
+            id="docOutput"
+            class="output-box"
+        >
+
+            <p>
+                Your generated document will appear here...
+            </p>
+
+        </div>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+
+    <!-- Authentication protection -->
+    <script src="js/auth-check.js"></script>
+
+    <!-- Logout functionality -->
+    <script src="js/logout.js"></script>
+
+    <!-- Document generation functionality -->
+    <script src="js/documents.js"></script>
+
+</body>
+
+</html>

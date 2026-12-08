@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard - CSC Consult AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP NAVBAR -->
+<header class="dashboard-nav">
+    <div class="logo">CSC Consult AI</div>
+
+    <nav>
+    <a href="dashboard.html" class="active">Dashboard</a>
+    <a href="profile.html">Profile</a>
+    <a href="recommendations.html">Recommendations</a>
+    <a href="universities.html">Universities</a>
+    <a href="scholarships.html">Scholarships</a>
+    <a href="documents.html">Documents</a>
+    <a href="chatbot.html">Chatbot</a>
+    <a href="deadlines.html">Deadlines</a>
+</nav>
+
+    <div class="auth-buttons">
+        <a href="#" id="logoutBtn" class="btn-outline">Logout</a>
+    </div>
+</header>
+
+<!-- MAIN -->
+<main class="dashboard-main">
+
+    <h1 id="welcomeMessage">
+    Welcome to Your Dashboard
+</h1>
+
+    <div class="card-grid">
+
+        <div class="dash-card">
+            <h3>Profile</h3>
+            <p>Complete your academic profile</p>
+            <a href="profile.html" class="btn-primary">Open</a>
+        </div>
+
+        <div class="dash-card">
+            <h3>Recommendations</h3>
+            <p>View AI suggested universities</p>
+            <a href="recommendations.html" class="btn-primary">Open</a>
+        </div>
+
+        <div class="dash-card">
+            <h3>Documents</h3>
+            <p>Generate SOP, CV, LOR</p>
+            <a href="documents.html" class="btn-primary">Open</a>
+        </div>
+
+        <div class="dash-card">
+            <h3>Chatbot</h3>
+            <p>Ask scholarship questions</p>
+            <a href="chatbot.html" class="btn-primary">Open</a>
+        </div>
+
+        <div class="dash-card">
+            <h3>Deadlines</h3>
+            <p>Track important dates</p>
+            <a href="deadlines.html" class="btn-primary">Open</a>
+        </div>
+
+    </div>
+
+</main>
+<script src="js/auth-check.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

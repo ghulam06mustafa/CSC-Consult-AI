@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Recommendations - CSC Consult AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="dashboard-nav">
+    <div class="logo">CSC Consult AI</div>
+
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="profile.html">Profile</a>
+        <a href="recommendations.html" class="active">Recommendations</a>
+        <a href="universities.html">Universities</a>
+        <a href="scholarships.html">Scholarships</a>
+        <a href="documents.html">Documents</a>
+        <a href="chatbot.html">Chatbot</a>
+        <a href="deadlines.html">Deadlines</a>
+    </nav>
+
+    <div class="auth-buttons">
+        <a href="#" id="logoutBtn" class="btn-outline">Logout</a>
+    </div>
+</header>
+
+<main class="dashboard-main">
+
+    <h1>AI University Recommendations</h1>
+
+    <p class="page-subtitle">
+        Generate university and scholarship recommendations based on your saved student profile.
+    </p>
+
+    <div id="messageBox" class="message-box"></div>
+
+    <div class="action-bar">
+        <button id="generateBtn" class="btn-primary">
+            Generate AI Recommendations
+        </button>
+    </div>
+
+    <section class="profile-card">
+        <h2>Recommendations Result</h2>
+
+        <div id="results" class="ai-result-box">
+            Click the button above to generate recommendations.
+        </div>
+    </section>
+
+</main>
+
+<script src="js/auth-check.js"></script>
+<script src="js/recommendations.js"></script>
+
+</body>
+</html>

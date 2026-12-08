@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Edit Profile - CSC Consult AI</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="dashboard-nav">
+    <div class="logo">CSC Consult AI</div>
+
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="profile.html" class="active">Profile</a>
+        <a href="recommendations.html">Recommendations</a>
+        <a href="universities.html">Universities</a>
+        <a href="scholarships.html">Scholarships</a>
+        <a href="documents.html">Documents</a>
+        <a href="chatbot.html">Chatbot</a>
+        <a href="deadlines.html">Deadlines</a>
+    </nav>
+
+    <div class="auth-buttons">
+        <a href="#" id="logoutBtn" class="btn-outline">Logout</a>
+    </div>
+</header>
+
+<main class="dashboard-main">
+
+    <h1 id="pageTitle">Edit Profile</h1>
+
+    <p class="page-subtitle">
+        Update your academic information for CSC scholarship consultancy.
+    </p>
+
+    <div id="messageBox" class="message-box"></div>
+
+    <section class="profile-card">
+
+        <form id="profileEditForm" class="profile-form">
+
+            <div class="form-group">
+                <label>Degree Level</label>
+                <input type="text" id="degree_level" required>
+            </div>
+
+            <div class="form-group">
+                <label>Current Degree</label>
+                <input type="text" id="current_degree" required>
+            </div>
+
+            <div class="form-group">
+                <label>University</label>
+                <input type="text" id="university" required>
+            </div>
+
+            <div class="form-group">
+                <label>Field of Study</label>
+                <input type="text" id="field_of_study" required>
+            </div>
+
+            <div class="form-group">
+                <label>CGPA</label>
+                <input type="number" step="0.01" id="cgpa" required>
+            </div>
+
+            <div class="form-group">
+                <label>IELTS Score</label>
+                <input type="number" step="0.5" id="ielts_score">
+            </div>
+
+            <div class="form-group">
+                <label>Preferred City</label>
+                <input type="text" id="preferred_city">
+            </div>
+
+            <div class="form-group checkbox-group">
+                <label>
+                    <input type="checkbox" id="scholarship_required">
+                    Scholarship Required
+                </label>
+            </div>
+
+            <div class="form-group full-row">
+                <label>Research Interests</label>
+                <textarea id="research_interests" rows="4"></textarea>
+            </div>
+
+            <div class="form-actions full-row">
+                <button type="submit" id="saveBtn" class="btn-primary">
+                    Update Profile
+                </button>
+
+                <a href="profile.html" class="btn-outline">
+                    Cancel
+                </a>
+            </div>
+
+        </form>
+
+    </section>
+
+</main>
+
+<script src="js/auth-check.js"></script>
+<script src="js/profile-edit.js"></script>
+
+</body>
+</html>

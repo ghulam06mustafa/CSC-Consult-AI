@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Chatbot - CSC Consult AI</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+    <!-- TOP NAV -->
+
+    <header class="dashboard-nav">
+
+        <div class="logo">
+            CSC Consult AI
+        </div>
+
+
+        <nav>
+
+            <a href="dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="profile.html">
+                Profile
+            </a>
+
+            <a href="recommendations.html">
+                Recommendations
+            </a>
+
+            <a href="universities.html">Universities</a>
+            <a href="scholarships.html">Scholarships</a>
+
+            <a href="documents.html">
+                Documents
+            </a>
+
+            <a href="chatbot.html" class="active">
+                Chatbot
+            </a>
+
+            <a href="deadlines.html">
+                Deadlines
+            </a>
+
+             
+
+        </nav>
+
+
+        <div class="auth-buttons">
+
+            <a
+                href="#"
+                id="logoutBtn"
+                class="btn-outline"
+            >
+                Logout
+            </a>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- MAIN -->
+
+    <main class="dashboard-main">
+
+        <h1>
+            AI Chatbot
+        </h1>
+
+
+        <p class="page-subtitle">
+
+            Ask questions about CSC scholarships,
+            Chinese universities, programs, and your
+            application.
+
+        </p>
+
+
+        <div class="chat-container">
+
+
+            <!-- CHAT MESSAGES -->
+
+            <div
+                id="chatBox"
+                class="chat-box"
+            >
+
+                <div class="message bot">
+
+                    Hello! Ask me anything about CSC
+                    scholarships or Chinese universities.
+
+                </div>
+
+            </div>
+
+
+
+            <!-- INPUT -->
+
+            <div class="chat-input">
+
+                <input
+                    type="text"
+                    id="chatInput"
+                    placeholder="Type your question..."
+                    autocomplete="off"
+                >
+
+
+                <button
+                    id="sendBtn"
+                    class="btn-primary"
+                >
+                    Send
+                </button>
+
+            </div>
+
+
+        </div>
+
+    </main>
+
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="js/auth-check.js"></script>
+
+    <script src="js/logout.js"></script>
+
+    <script src="js/chatbot.js"></script>
+
+
+</body>
+
+</html>

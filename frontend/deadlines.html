@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Deadlines - CSC Consult AI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="dashboard-nav">
+
+    <div class="logo">
+        CSC Consult AI
+    </div>
+
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="profile.html">Profile</a>
+        <a href="recommendations.html">Recommendations</a>
+        <a href="universities.html">Universities</a>
+        <a href="scholarships.html">Scholarships</a>
+        <a href="documents.html">Documents</a>
+        <a href="chatbot.html">Chatbot</a>
+        <a href="deadlines.html" class="active">Deadlines</a>
+    </nav>
+
+    <div class="auth-buttons">
+        <a href="#" id="logoutBtn" class="btn-outline">
+            Logout
+        </a>
+    </div>
+
+</header>
+
+
+<main class="dashboard-main deadlines-page">
+
+    <div class="deadlines-header">
+
+        <h1>Application Deadlines</h1>
+
+        <p class="page-subtitle">
+            View verified scholarship and university
+            application deadlines.
+        </p>
+
+    </div>
+
+
+    <!-- SUMMARY -->
+
+    <div class="deadline-summary">
+
+        <div class="deadline-summary-card">
+            <span class="summary-number" id="totalCount">
+                0
+            </span>
+
+            <span class="summary-label">
+                All Deadlines
+            </span>
+        </div>
+
+
+        <div class="deadline-summary-card">
+            <span class="summary-number" id="closingCount">
+                0
+            </span>
+
+            <span class="summary-label">
+                Closing Soon
+            </span>
+        </div>
+
+
+        <div class="deadline-summary-card">
+            <span class="summary-number" id="upcomingCount">
+                0
+            </span>
+
+            <span class="summary-label">
+                Upcoming
+            </span>
+        </div>
+
+
+        <div class="deadline-summary-card">
+            <span class="summary-number" id="passedCount">
+                0
+            </span>
+
+            <span class="summary-label">
+                Passed
+            </span>
+        </div>
+
+    </div>
+
+
+    <!-- FILTERS -->
+
+    <div class="deadline-filters">
+
+        <button
+            class="deadline-filter active"
+            data-filter="all">
+            All
+        </button>
+
+        <button
+            class="deadline-filter"
+            data-filter="closing">
+            Closing Soon
+        </button>
+
+        <button
+            class="deadline-filter"
+            data-filter="upcoming">
+            Upcoming
+        </button>
+
+        <button
+            class="deadline-filter"
+            data-filter="passed">
+            Passed
+        </button>
+
+    </div>
+
+
+    <!-- LOADING -->
+
+    <div id="loadingMessage"
+         class="deadline-message">
+
+        Loading deadlines...
+
+    </div>
+
+
+    <!-- ERROR -->
+
+    <div id="errorMessage"
+         class="deadline-message deadline-error"
+         style="display: none;">
+
+    </div>
+
+
+    <!-- DEADLINE CONTENT -->
+
+    <div id="deadlineSections"
+         style="display: none;">
+
+
+        <!-- CLOSING SOON -->
+
+        <section
+            class="deadline-section"
+            id="closingSection">
+
+            <div class="deadline-section-header">
+
+                <div>
+                    <h2>Closing Soon</h2>
+
+                    <p>
+                        Deadlines within the next 30 days.
+                    </p>
+                </div>
+
+                <span
+                    class="section-count"
+                    id="closingSectionCount">
+                    0
+                </span>
+
+            </div>
+
+            <div
+                id="closingList"
+                class="deadline-grid">
+            </div>
+
+        </section>
+
+
+        <!-- UPCOMING -->
+
+        <section
+            class="deadline-section"
+            id="upcomingSection">
+
+            <div class="deadline-section-header">
+
+                <div>
+                    <h2>Upcoming</h2>
+
+                    <p>
+                        Future application deadlines.
+                    </p>
+                </div>
+
+                <span
+                    class="section-count"
+                    id="upcomingSectionCount">
+                    0
+                </span>
+
+            </div>
+
+            <div
+                id="upcomingList"
+                class="deadline-grid">
+            </div>
+
+        </section>
+
+
+        <!-- PASSED -->
+
+        <section
+            class="deadline-section"
+            id="passedSection">
+
+            <div class="deadline-section-header">
+
+                <div>
+                    <h2>Passed</h2>
+
+                    <p>
+                        Previous application deadlines.
+                    </p>
+                </div>
+
+                <span
+                    class="section-count"
+                    id="passedSectionCount">
+                    0
+                </span>
+
+            </div>
+
+            <div
+                id="passedList"
+                class="deadline-grid">
+            </div>
+
+        </section>
+
+
+        <!-- NOT PUBLISHED -->
+
+        <section
+            class="deadline-section"
+            id="notPublishedSection">
+
+            <div class="deadline-section-header">
+
+                <div>
+                    <h2>Deadline Not Published</h2>
+
+                    <p>
+                        Application dates have not yet
+                        been announced.
+                    </p>
+                </div>
+
+            </div>
+
+            <div
+                id="notPublishedList"
+                class="deadline-grid">
+            </div>
+
+        </section>
+
+
+    </div>
+
+
+    <!-- EMPTY -->
+
+    <div id="emptyMessage"
+         class="deadline-empty"
+         style="display: none;">
+
+        <h3>No deadlines found</h3>
+
+        <p>
+            There are no deadlines available for
+            the selected category.
+        </p>
+
+    </div>
+
+</main>
+
+
+<script src="js/auth-check.js"></script>
+<script src="js/logout.js"></script>
+<script src="js/deadlines.js"></script>
+
+</body>
+
+</html>
